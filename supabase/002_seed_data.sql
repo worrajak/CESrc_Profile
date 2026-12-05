@@ -76,8 +76,8 @@ VALUES
 ),
 (
   'a0000001-0000-0000-0000-000000000007',
-  'รศ.ดร.', 'อนนท์', 'นำอิน',
-  'Assoc.Prof.Dr.', 'Anon', 'Namin',
+  'ผศ.ดร.', 'อนนท์', 'นำอิน',
+  'Asst.Prof.Dr.', 'Anon', 'Namin',
   'member',
   'Division of Electrical Engineering', 'Faculty of Engineering',
   'Rajamangala University of Technology Lanna', 'Chiang Mai',
@@ -95,7 +95,7 @@ VALUES
 (
   'a0000001-0000-0000-0000-000000000009',
   'ผศ.ดร.', 'วรจักร์', 'เมืองใจ',
-  'Asst.Prof.Dr.', 'Worajak', 'Muangjai',
+  'Asst.Prof.Dr.', 'Worrajak', 'Muangjai',
   'member',
   'Division of Electrical Engineering', 'Faculty of Engineering',
   'Rajamangala University of Technology Lanna', 'Chiang Mai',
@@ -345,6 +345,6 @@ INSERT INTO academic_services (title_th, title_en, service_type, capacity, syste
 -- 3. Email สมาชิก — ต้องให้สมาชิกยืนยัน (ยกเว้น worrajak@gmail.com จาก PDF p.47)
 -- 4. Full author list ของ PUB-2 (Energies 2025) และ PUB-4 (Energies 2023)
 --    ใส่ "et al." เพราะต้องเปิดบทความจริงเพื่อยืนยัน
--- 5. Worajak มี 23 publications + 53 citations ใน ResearchGate
+-- 5. Worrajak มี 23 publications + 53 citations ใน ResearchGate
 --    แต่ไม่สามารถดึงรายละเอียดแต่ละบทความจาก web search
 -- 6. ที่ปรึกษากระทรวงการคลัง เลขที่ 807/2561 (PDF p.4) — ยืนยันจาก PDF

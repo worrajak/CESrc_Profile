@@ -27,7 +27,7 @@ const RESEARCHERS = {
   worajak: {
     id: "a0000001-0000-0000-0000-000000000009",
     titleTh: "ผศ.ดร.", firstNameTh: "วรจักร์", lastNameTh: "เมืองใจ",
-    titleEn: "Asst.Prof.Dr.", firstNameEn: "Worajak", lastNameEn: "Muangjai",
+    titleEn: "Asst.Prof.Dr.", firstNameEn: "Worrajak", lastNameEn: "Muangjai",
     position: "Research Unit Member",
     positionTh: "สมาชิกหน่วยวิจัยระบบพลังงานสะอาด",
     department: "Division of Electrical Engineering",
